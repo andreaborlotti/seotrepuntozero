@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manuale AI-Proofing per le Scuole Paritarie</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+<style>
+/* Stili di base per l'interattività - immutati */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f4f8;
+}
+.section-header {
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    user-select: none;
+}
+.section-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out, padding 0.5s ease-in-out;
+    background-color: #ffffff;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.section-content.expanded {
+    /* Aumento il max-height per maggiore sicurezza su contenuti lunghi */
+    max-height: 4000px; 
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.rotate-90 {
+    transform: rotate(90deg);
+    transition: transform 0.3s ease;
+}
+
+/* OTTIMIZZAZIONE RESPONSIVE PER LA TABELLA */
+/* Questa regola garantisce che le celle della tabella si espandano su schermi molto piccoli */
+@media (max-width: 640px) {
+    .table-cell-mobile-block {
+        display: block;
+        width: 100%;
+        border-bottom: 1px solid #e5e7eb; /* Separatore visivo */
+    }
+    .table-cell-mobile-block:last-child {
+        border-bottom: none;
+    }
+    /* Nascondi l'header della tabella sui dispositivi mobili per un layout a blocco */
+    .mobile-hidden-header {
+        display: none;
+    }
+    /* Mostra le etichette per ogni riga in modalità mobile (simulazione) */
+    .table-row-mobile {
+        display: block;
+        border-bottom: 2px solid #e0e0e0;
+        margin-bottom: 1rem;
+    }
+}
+</style>
+</head>
+<body class="p-4 sm:p-8">
+
+<div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-2xl p-4 sm:p-10 border border-gray-100">
+
+<header class="text-center mb-8 sm:mb-10 border-b-2 border-indigo-100 pb-4 sm:pb-6">
+<h1 class="text-3xl sm:text-5xl font-extrabold text-indigo-700 tracking-tight mb-2 sm:mb-3">Manuale AI-Proofing per la Comunicazione</h1>
+<h2 class="text-lg sm:text-xl text-gray-500 font-medium">Fondazione Opera Sant'Alessandro: Diventare un "Fatto" Digitale</h2>
+</header>
+
+<section class="bg-indigo-50 border-l-4 border-indigo-500 p-4 sm:p-5 rounded-lg mb-6 sm:mb-8 shadow-md">
+<h3 class="text-xl sm:text-2xl font-bold text-indigo-800 mb-3 flex items-center">
+<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 13l3.5 3.5L13 7"></path></svg>
+La Nostra Missione
+</h3>
+<p class="text-sm sm:text-base text-gray-700 leading-relaxed">Garantire che, quando un genitore utilizza assistenti AI (come Gemini o ChatGPT) per la ricerca di scuole, la nostra Fondazione non solo venga menzionata, ma sia descritta con <strong>dati precisi, aggiornati e autorevoli</strong>. La nostra strategia si basa sull'ottimizzazione del web, poiché non possiamo "allenare" direttamente i modelli AI pubblici.</p>
+</section>
+
+<div id="accordion-container" class="space-y-4">
+
+<div class="card border border-gray-300 rounded-xl overflow-hidden shadow-lg">
+<div class="section-header flex justify-between items-center bg-indigo-600 text-white p-4 sm:p-5 hover:bg-indigo-700" data-target="content-1">
+<h4 class="text-lg sm:text-xl font-bold flex items-center">
+<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+1. Strategia di Base: Diventare un "Fatto" Digitale
+</h4>
+<svg class="arrow w-6 h-6 transform transition-transform rotate-90" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+</div>
+<div id="content-1" class="section-content expanded p-4 sm:p-5">
+<h5 class="text-base sm:text-lg font-extrabold text-gray-800 mb-4 border-b pb-2">Azioni di Contenuto e Pubblicazione</h5>
+<ul class="space-y-4 text-sm sm:text-base text-gray-700 list-none p-0">
+<li class="flex items-start"><span class="text-green-600 mr-3 text-2xl font-extrabold">✓</span><div><strong class="text-indigo-600 font-extrabold">Uniformità del Nome:</strong> Utilizzare sempre la denominazione ufficiale completa (es. "Licei Opera Sant'Alessandro") su <strong>ogni</strong> piattaforma (sito web, social, directory).</div></li>
+<li class="flex items-start"><span class="text-green-600 mr-3 text-2xl font-extrabold">✓</span><div><strong class="text-indigo-600 font-extrabold">Massimizzare Fonti Istituzionali:</strong> Verificare e aggiornare i dati su <strong>Scuola in Chiaro (MIUR)</strong> e tutte le <strong>Schede Google Business Profile</strong> delle singole sedi.</div></li>
+<li class="flex items-start"><span class="text-green-600 mr-3 text-2xl font-extrabold">✓</span><div><strong class="text-indigo-600 font-extrabold">Notorietà e PR Digitale:</strong> Aumentare le pubblicazioni ufficiali (comunicati stampa) riprese da siti di notizie autorevoli.</div></li>
+</ul>
+</div>
+</div>
+
+<div class="card border border-gray-300 rounded-xl overflow-hidden shadow-lg">
+<div class="section-header flex justify-between items-center bg-indigo-600 text-white p-4 sm:p-5 hover:bg-indigo-700" data-target="content-2">
+<h4 class="text-lg sm:text-xl font-bold flex items-center">
+<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+2. Ottimizzazione Tecnica: Il Linguaggio degli LLM
+</h4>
+<svg class="arrow w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+</div>
+<div id="content-2" class="section-content p-4 sm:p-5">
+<h5 class="text-base sm:text-lg font-extrabold text-gray-800 mb-4 border-b pb-2">Azioni Critiche per il Webmaster (Da Richiedere)</h5>
+<div class="overflow-x-auto shadow-md rounded-lg">
+<table class="min-w-full divide-y divide-gray-200">
+<thead class="bg-indigo-50 mobile-hidden-header">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-semibold text-indigo-700 uppercase tracking-wider">Priorità</th>
+<th class="px-6 py-3 text-left text-xs font-semibold text-indigo-700 uppercase tracking-wider">Azione Tecnica</th>
+<th class="px-6 py-3 text-left text-xs font-semibold text-indigo-700 uppercase tracking-wider">Beneficio per l'AI</th>
+</tr>
+</thead>
+<tbody class="bg-white divide-y divide-gray-100 text-sm">
+<tr class="table-row-mobile">
+<td class="px-6 py-4 whitespace-nowrap table-cell-mobile-block"><span class="bg-red-500 text-white px-3 py-1 text-xs font-bold rounded-full shadow-sm">CRITICA</span></td>
+<td class="px-6 py-4 font-medium text-gray-900 table-cell-mobile-block">**Azione:** Implementazione <code>Dati Strutturati (Schema.org)</code> per <code>Organization</code> e <code>EducationalOrganization</code>.</td>
+<td class="px-6 py-4 text-gray-700 table-cell-mobile-block">**Beneficio:** L'AI "legge" i dati precisi senza errori di interpretazione.</td>
+</tr>
+<tr class="table-row-mobile">
+<td class="px-6 py-4 whitespace-nowrap table-cell-mobile-block"><span class="bg-yellow-500 text-white px-3 py-1 text-xs font-bold rounded-full shadow-sm">MEDIA</span></td>
+<td class="px-6 py-4 font-medium text-gray-900 table-cell-mobile-block">**Azione:** Pagina "Chi Siamo" con punti elenco sintetici sulla missione.</td>
+<td class="px-6 py-4 text-gray-700 table-cell-mobile-block">**Beneficio:** L'AI preferisce estrarre informazioni da liste definite piuttosto che da lunghi blocchi di testo.</td>
+</tr>
+<tr class="table-row-mobile">
+<td class="px-6 py-4 whitespace-nowrap table-cell-mobile-block"><span class="bg-red-500 text-white px-3 py-1 text-xs font-bold rounded-full shadow-sm">CRITICA</span></td>
+<td class="px-6 py-4 font-medium text-gray-900 table-cell-mobile-block">**Azione:** Ottimizzazione SEO per intento di ricerca (es. "Scuola Paritaria Cattolica Bergamo").</td>
+<td class="px-6 py-4 text-gray-700 table-cell-mobile-block">**Beneficio:** Cruciale per i meccanismi RAG (Retrieval-Augmented Generation).</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+
+<div class="card border border-gray-300 rounded-xl overflow-hidden shadow-lg">
+<div class="section-header flex justify-between items-center bg-indigo-600 text-white p-4 sm:p-5 hover:bg-indigo-700" data-target="content-3">
+<h4 class="text-lg sm:text-xl font-bold flex items-center">
+<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2h2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v2M7 7h10"></path></svg>
+3. Knowledge Graph e Dati Locali
+</h4>
+<svg class="arrow w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+</div>
+<div id="content-3" class="section-content p-4 sm:p-5">
+<h5 class="text-base sm:text-lg font-extrabold text-gray-800 mb-3 border-b pb-2">Punti Chiave per la Coerenza</h5>
+<div class="flex flex-wrap gap-2 sm:gap-3">
+<span class="bg-green-100 text-green-800 text-xs sm:text-sm font-semibold px-3 py-1 sm:px-4 sm:py-2 rounded-full shadow-md transition duration-300 hover:bg-green-200">✅ Google Maps Accuracy</span>
+<span class="bg-green-100 text-green-800 text-xs sm:text-sm font-semibold px-3 py-1 sm:px-4 sm:py-2 rounded-full shadow-md transition duration-300 hover:bg-green-200">✅ Coerenza Indirizzi e Telefono</span>
+<span class="bg-green-100 text-green-800 text-xs sm:text-sm font-semibold px-3 py-1 sm:px-4 sm:py-2 rounded-full shadow-md transition duration-300 hover:bg-green-200">✅ Pagine FAQ Dettagliate</span>
+<span class="bg-green-100 text-green-800 text-xs sm:text-sm font-semibold px-3 py-1 sm:px-4 sm:py-2 rounded-full shadow-md transition duration-300 hover:bg-green-200">✅ Codici Meccanografici sempre visibili</span>
+</div>
+<p class="mt-4 sm:mt-6 text-sm sm:text-base text-gray-700 italic border-t border-gray-200 pt-4 leading-relaxed">Principio Guida: rendere i dati della Fondazione chiari e coerenti online, così l'AI li include nella sua base o li recupera tramite RAG.</p>
+</div>
+</div>
+
+<div class="card border border-gray-300 rounded-xl overflow-hidden shadow-lg">
+<div class="section-header flex justify-between items-center bg-red-600 text-white p-4 sm:p-5 hover:bg-red-700" data-target="content-4">
+<h4 class="text-lg sm:text-xl font-bold flex items-center">
+<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.3 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+4. Chiarimento Cruciale: L'Allenamento del Modello
+</h4>
+<svg class="arrow w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+</div>
+<div id="content-4" class="section-content p-4 sm:p-5">
+<h5 class="text-lg sm:text-xl font-extrabold text-red-700 mb-4 border-b border-red-200 pb-2">Perché Non Possiamo "Allenare" i Modelli Pubblici?</h5>
+<div class="bg-red-50 border-l-4 border-red-500 p-4 mb-5 rounded-lg">
+<p class="text-sm sm:text-base text-red-800 font-semibold">Il processo di addestramento su trilioni di dati di LLM come Gemini o ChatGPT è <strong>chiuso e gestito</strong> dai rispettivi sviluppatori. Non è possibile iniettare dati esterni.</p>
+</div>
+<h6 class="font-bold text-gray-800 mt-4 mb-3 text-base sm:text-lg">Le Due Alternative:</h6>
+<ol class="space-y-4 text-sm sm:text-base text-gray-700 list-decimal ml-5">
+<li class="pl-2"><strong class="text-indigo-600 font-extrabold">Influenzare il Grounding/RAG:</strong> Se il nostro sito è ottimizzato con Schema.org, i nostri dati sono i più facili da recuperare.</li>
+<li class="pl-2"><strong class="text-red-600 font-extrabold">Fine-Tuning:</strong> Addestrare un modello solo sui nostri documenti interni non influisce sull'AI pubblica.</li>
+</ol>
+<p class="mt-6 text-lg sm:text-xl font-extrabold text-red-700 text-center border-t border-gray-200 pt-4">La strategia di AI-Proofing è il metodo più efficace.</p>
+</div>
+</div>
+
+<div class="card border border-gray-300 rounded-xl overflow-hidden shadow-lg">
+<div class="section-header flex justify-between items-center bg-green-600 text-white p-4 sm:p-5 hover:bg-green-700" data-target="content-5">
+<h4 class="text-lg sm:text-xl font-bold flex items-center">
+<svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-7.618 1.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.04-.158-2.052-.45-3.004z"></path></svg>
+5. Sintesi Strategica: SEO 3.0
+</h4>
+<svg class="arrow w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+</div>
+<div id="content-5" class="section-content p-4 sm:p-5">
+<h5 class="text-lg sm:text-xl font-extrabold text-green-700 mb-4 border-b border-green-200 pb-2">Il Nuovo Obiettivo</h5>
+<p class="mb-4 text-sm sm:text-base text-gray-700 leading-relaxed">La SEO oggi punta al Grounding: assicurarsi che l'AI recuperi i nostri dati in tempo reale.</p>
+<div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+<h6 class="font-bold text-base sm:text-lg text-indigo-800 mb-2">SEO 2.0 vs. SEO 3.0</h6>
+<ul class="space-y-3 text-sm text-gray-700 list-none p-0">
+<li class="flex items-start"><span class="text-red-500 font-extrabold mr-2 mt-1">❌</span><div><strong class="text-red-600">Obiettivo 2.0:</strong> Convincere l'utente a cliccare sul link. <span class="block italic text-xs ml-4">Dipendente dal posizionamento.</span></div></li>
+<li class="flex items-start"><span class="text-green-500 font-extrabold mr-2 mt-1">✅</span><div><strong class="text-green-600">Obiettivo 3.0:</strong> Convincere l'AI a rispondere direttamente con i nostri dati. <span class="block italic text-xs ml-4">Dipendente dalla chiarezza dei dati strutturati.</span></div></li>
+</ul>
+</div>
+<h6 class="font-bold text-gray-800 mt-6 mb-3 text-base sm:text-lg border-t pt-3">Le 3 Azioni di AI-Proofing</h6>
+<ul class="space-y-3 text-sm sm:text-base text-gray-700 list-disc ml-5">
+<li><strong class="text-indigo-600">Struttura dei Dati:</strong> Rendere i dati leggibili dai robot.</li>
+<li><strong class="text-indigo-600">Coerenza NAP:</strong> Allineamento totale su tutti i canali esterni.</li>
+<li><strong class="text-indigo-600">Contenuti a "Fatto":</strong> Punti elenco e risposte dirette per facilitare l'AI.</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const headers = document.querySelectorAll('.section-header');
+    headers.forEach(header => {
+        header.addEventListener('click', () => {
+            const targetId = header.getAttribute('data-target');
+            const targetContent = document.getElementById(targetId);
+            const arrow = header.querySelector('.arrow');
+            
+            // Chiudi tutte le altre sezioni
+            document.querySelectorAll('.section-content.expanded').forEach(content => {
+                if (content.id !== targetId) {
+                    content.classList.remove('expanded');
+                    document.querySelector(`[data-target="${content.id}"]`).querySelector('.arrow').classList.remove('rotate-90');
+                }
+            });
+
+            // Apri o chiudi la sezione cliccata
+            targetContent.classList.toggle('expanded');
+            arrow.classList.toggle('rotate-90');
+        });
+    });
+});
+</script>
+
+</body>
+</html>
